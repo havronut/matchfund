@@ -1,0 +1,740 @@
+
+[
+  {
+    "title": "Low-Fossil-Fuel ESG Funds",
+    "description": [
+        "Comprising ESG funds with reported investments that have environmental and social characteristics according to SFDR Article 8.",
+        "These funds exhibit low greenhouse gas (GHG) intensities and have minimal involvement with companies active in the fossil fuel sector.",
+        "The cluster showcases a balanced gender diversity on boards and minor exposure to fossil fuels extraction and related activities."
+    ],
+    "funds": [
+        {"GG00B5SNRY87": "PARS GROU/I EUR EUR"},
+        {"GG00B52MXV06": "PARS GROU/I GBP GBP"},
+        {"GG00B57GCT81": "PARS GROU/I CHF CHF"},
+        {"GG00B5TDGJ56": "PARS GROU/P USD USD"},
+        {"GG00B58LGT06": "PARS GROU/P CHF CHF"},
+        {"GG00B52VG522": "PARS GROU/P EUR GBP"},
+        {"GG00BLG33Y41": "PARS GROU/UT E CHF ACC"},
+        {"GG00BLG33X34": "PARS GROU/UT E USD ACC"},
+        {"GG00BLG33W27": "The Part Fd/Ut Cl-EUR E EUR"},
+        {"GG00BLG33V10": "The Part Fd/Ut Cl-GBP E GBP"},
+        {"GG00BWFGQ647": "NTH TST/PARTNERS C CH CHF"},
+        {"GG00BWFGQ753": "NTH TST/PARTNERS C US USD"},
+        {"GG00BFWK7H85": "PARS GROU/PARTNERS N US N USD"},
+        {"GG00BGGM0Y54": "PARS GROU/PARTNERS E-N E-N CHF"},
+        {"GG00BGGM1312": "PARS GROU/PARTNERS E-N E-N EUR"},
+        {"GG00BGGM1429": "PARS GROU/PARTNERS E-N E-N GBP"},
+        {"GG00BGGM1536": "PARS GROU/PARTNERS E-N E-N USD"},
+        {"GG00BGGM1643": "PARS GROU/PARTNERS C-N C-N CHF"},
+        {"GG00BGGM1759": "PARS GROU/PARTNERS C-N C-N EUR"},
+        {"GG00BGGM1866": "PARS GROU/PARTNERS C-N C-N USD"},
+        {"GG00BGGM1973": "PARS GROU/PARTNERS B-N B-N GBP"},
+        {"GG00BGGM1B92": "PARS GROU/PARTNERS T-N T-N CHF"},
+        {"GG00BGGM1C00": "PARS GROU/PARTNERS T-N T-N USD"},
+        {"GG00BGGM1D17": "PARS GROU/PARTNERS N-N N-N GBP"},
+        {"GG00BGGM1F31": "PARS GROU/PARTNERS N-N N-N USD"},
+        {"GG00BMD24M63": "PARS GROU/PARTNERS USD A-N AUD"},
+        {"GG00BQB32251": "PARS GROU/PARTNERS CAD- CAD-N ACC C"}
+    ]
+},
+
+{
+  "title": "Sustainable and Engaged Investment Cluster",
+  "description": [
+    "Funds are dedicated to sustainable investments with high environmental or social characteristics.",
+    "Broad and deep engagement with issuers, high majority with over 95% coverage in Scope 1, 2, and 3 GHG emissions.",
+    "Exclusions thresholds are applied to activities such as alcohol, tobacco, gambling, adult entertainment, and fossil fuels."
+  ],
+    "funds": [
+        {"AT0000973037": "GUTM KAG/PRIME VAL INC CHF H A"},
+        {"AT0000973029": "GUTM KAG/PRIME VAL INC EUR R A"},
+        {"AT0000803689": "GUTM KAG/PRIME VAL GROW EUR R A"},
+        {"AT0000803697": "GUTM KAG/PRIME VAL GROW CHF A H"}
+    ]
+},
+
+{
+  "title": "Norwegian ESG-Aligned Financial Instruments",
+  "description": [
+    "All funds share the same EET Version of 1.0, indicating a unified environmental, social and governance (ESG) reporting framework.",
+    "Each fund is categorized under Financial Instrument SFDR Product Type 8.0, which suggests a commitment to sustainable investment or EU SFDR Article 8 compliance.",
+    "Under French AMF Doctrine Approach, all funds are marked with a 2.0, signifying a specific sustainable investment approach within the French regulatory framework."
+  ],
+    "funds": [
+        {"NO0010848997": "DNB Low Ca Cred/IN FDS"},
+        {"NO0012525585": "VERDIPAPIRFONDE/FD"},
+        {"NO0012525593": "VERDIPAPIRFONDE/EQ. FD"},
+        {"NO0010827819": "DNB Teknologi S"},
+        {"NO0012778523": "DNBKREDITTOBLIG/IN FDS"},
+        {"NO0012778531": "DNBOBLIGASJOIII/IN FDS"},
+        {"NO0012771163": "DNB OBLIGASJON/IN FDS"},
+        {"NO0012766213": "DNB Global Emerging Markets B"},
+        {"NO0012766338": "DNB G LAVKARBON/EQ. FD"},
+        {"NO0012766080": "DNB Global Emerging Markets L"},
+        {"NO0012765991": "DNBGLOBAL(IV/EQ. FD"},
+        {"NO0012778655": "DNB Finans D"},
+        {"NO0012778648": "DNB Health Care D"}
+    ]
+},
+
+
+{
+  "title": "Cluster: High-GHG Emissions Focus",
+  "description": [
+    "Focuses on ESG funds with significant amounts of GHG emissions data reported across Scopes 1, 2, and 3.",
+    "Includes funds which have a high level of exposure to companies involved in non-renewable energy consumption and production.",
+    "All funds listed appear to adhere to the SFDR Product Type 6 classification, suggesting a light to moderate approach towards sustainable investment."
+  ],
+  "funds": [
+        {"DE0009766832": "LBBW GELDM.F/ CL R"},
+        {"DE0008483678": "BW-RENTA-INT/"},
+        {"DE0009766881": "LBBW MUL.GLO/ CL R"},
+        {"DE0009780221": "LBBW AKT.EUR/ CL R"},
+        {"DE0008484502": "W+W INTL REN/"}
+  ]
+},
+{
+  "title": "High ESG Performance and Low Fossil Fuel Exposure Funds",
+  "description": [
+    "Funds exhibit high ESG performance adhering to rigorous environmental, social, and governance standards.",
+    "Low exposure to fossil fuel sector, indicating a focus on sustainability and potentially lower carbon footprint.",
+    "Significant coverage of assets eligible for scope 1, 2, and 3 greenhouse gas emissions reporting, reflecting comprehensive emission tracking."
+  ],
+    "funds": [
+        {"CH0487357052":"Var(CH)3ADEUSA/Ut Cl-G USD"},
+        {"CH0487357136":"Var(CH)3ADEUSA/Ut Cl-V CHF"},
+        {"CH0487357144":"Var(CH)3ADES/Ut Cl-G CHF"},
+        {"CH0530164190":"Var(CH)3ADEUSA/Ut Cl-V EUR"},
+        {"CH0531747381":"Var(CH)3ADES/Ut Cl-VE CHF CHF"},
+        {"CH0531753587":"Var(CH)3ADEUSA/Ut Cl-VE CHF CHF"},
+        {"CH1240611561":"Var(CH)3ADEUSA/Ut Cl-S CHF USD"},
+        {"CH1240611579":"Var(CH)3ADES/Ut Cl-S USD CHF"}
+    ]
+},
+
+{
+  "title": "Moderate ESG Integration Funds",
+  "description": [
+    "Funds focus on moderate integration of environmental or social characteristics into investment decisions.",
+    "Some funds adhere to the EU SFDR, indicating they follow Sustainable Finance Disclosure Regulation guidelines.",
+    "Investments vary in their degree of sustainability, with varied proportions reflected in taxonomy alignment and sovereign bond inclusions."
+  ],
+    "funds": [
+        {"NL0000215366": "Belfds. Zonnewi/Sh NLG"},
+        {"NL0000289627": "ORANGE FUND/Sh EUR"},
+        {"NL0000293348": "KEMPEN EUROPEAN/Sh EUR"},
+        {"NL0006089229": "KEMPEN GLOBAL H/Sh EUR"},
+        {"NL0009864487": "PHOENIX FUND/EUR"},
+        {"NL0010610309": "KEMPEN PROFIELF/EUR"}
+    ]
+},
+
+
+
+
+{
+  "title": "SFDR Article 8 Compliant Funds",
+  "description": [
+    "Majority commitment to sustainable investments with an emphasis on environmental or social characteristics.",
+    "Significant proportion of minimum or planned investments aligned with European Union's Sustainable Finance Disclosure Regulation (SFDR) Article 8.",
+    "Various coverage of GHG intensity, exposure to the fossil fuel sector, and board gender diversity across funds."
+  ],
+    "funds": [
+        {"DE0008474149": "DWS ART.INT./ CL ND"},
+        {"DE0009773010": "DWS GL EM EQ/ CL ND"},
+        {"IT0001080404": "SOLUZIONE ESG 10/OICVM NMON CLA EUR"},
+        {"LU0048424138":"PRO FONDS (LUX)/SH CHF"},
+        {"LU0048423916":"PRO FONDS (LUX)/CHF"},
+        {"LU0048423833":"PRO FONDS (LUX)/SH EUR"}
+    ]
+},
+
+{
+  "title": "High Emissions & Energy Intense ESG Cluster",
+  "description": [
+    "This cluster contains funds with significant GHG emissions across Scopes 1, 2, and 3 as indicated by the high total GHG emissions values.",
+    "Funds in this cluster are characterized by substantial energy consumption intensity within high-impact climate sectors such as Energy, Water Supply, Construction, and Transportation.",
+    "The cluster shows a moderate to low coverage of ESG reporting metrics, which may suggest a need for improved ESG data transparency and consistency in reporting."
+  ],
+    "funds": [
+        {"CH0281016938": "Von Fd PenInYd/Ut Cl-BV CHF"},
+        {"CH0281018728": "Von Fd PenInBal/Ut Cl-BV CHF"}
+    ]
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+        "title": "Sustainable Focus Funds",
+        "description": [
+            "Uniform ESG version 1.11 across all funds.",
+            "Classified under SFDR Product Type 8, indicating sustainable investment criteria.",
+            "A significant focus on investments with environmental or social characteristics (75%).",
+            "Reporting on carbon footprint (scope 1 & 2).",
+            "Adherence to the French AMF Doctrine Approach, suggesting compliance with specific regulatory guidelines."
+        ],
+        "funds": [
+            {"FR0000296436": "CPR STRATEDIS SI."},
+            {"IT0005125049": "AMUNDI ESG SELECTION BILANCIAT"},
+            {"IT0005125064": "AMUNDI ESG SELECTION CONSERVAT"},
+            {"IT0005125080": "AMUNDI ESG SELECTION DINAMICO"},
+            {"IT0005250243": "AMUNDI PRIMO INVESTIMENTO"},
+            {"AT0000857164": "AMUNDI/AMUNDI ETHIK FONDS A"},
+            {"AT0000857008": "AMUNDI/AMUNDI GF EURO RENT A"},
+            {"AT0000812698": "AMUNDI/AMUNDI GF VORS AKTIV A"},
+            {"AT0000774484": "AMUNDI/AMU ETH FDS EVO A"}
+        ]
+    },
+{
+  "title": "Sustainable Investment Funds",
+  "description": [
+    "Clusters SFDR Article 8 funds promoting environmental or social characteristics with financial instrument products having a minimal proportion of sustainable investment criteria defined under Article 8.",
+    "Environmental impact is measured and includes Scope 1, 2, and 3 GHG emissions, carbon footprint, and exposure to fossil fuel sectors, with varying coverage across the clustered funds.",
+    "Social and governance factors considered, such as gender diversity on boards, compliance with UNGCP and OECD guidelines, and involvement in controversial weapons."
+  ],
+    "funds": [
+        {"DE0008478082": "ODDOBH.GR.BD/ CL CR-EUR"}
+    ]
+},
+{
+  "title": "Sustainable Funds Cluster",
+  "description": [
+    "Funds uniformly feature an EET Version of 1.11, indicating a specific environmental, social, and governance focus.",
+    "All funds are categorized under SFDR Product Type 6.0, suggesting they follow certain sustainability-related disclosures.",
+    "The cluster includes various fund AUMs, with total Assets Under Management spread across different scales."
+  ],
+  "funds": [
+        {"ES0173856032": "CBNK MIX 25 FI/PT BASE"},
+        {"ES0126551037": "CBNK RF CP FI/PT BASE"},
+        {"ES0138253036": "CBNK RV ESPANA FI/PT BASE"},
+        {"ES0138712031": "CBNK RF EUR FI/PT BASE"},
+        {"ES0126553033": "CBNK RF FLEX FI/PT BASE"},
+        {"ES0138168036": "GESTIFONSA RV EUR FI/PT BASE"},
+        {"ES0116371008": "CBNK OBJ 2024 FI/PT"},
+        {"FR0007485230": "EUROPE INCOME F/EUR"},
+        {"LU0012006317": "TREETOP CONV.SICAV/EUR"},
+        {"LU0067059799": "DNB FUND-ASIAN MID/SH EUR"},
+        {"AT0000828553": "KEPLER FDS/ALPEN PRBK AUSG STR T"},
+        {"AT0000969787": "KEPLER FDS/KEPLER VORS MIXFDS A"},
+        {"AT0000784756": "KEPLER FDS/KEPLER EURO PL RF A"},
+        {"AT0000799804": "KEPLER FDS/KEPLER DOLLAR RF A USD"},
+        {"AT0000799846": "KEPLER FDS/KEPLER EUROPA RF A"},
+        {"AT0000825468": "KEPLER FDS/KEPLER MIX SOLIDE A"},
+        {"AT0000825476": "KEPLER FDS/KEPLER MIX AUSGEW A"},
+        {"AT0000825500": "KEPLER FDS/KEPLER MIX DYNAM A"}
+  ]
+},
+{
+  "title": "Sustainable Investments Focused Funds",
+  "description": [
+     "All funds follow EET Version 1.11, indicating a specific environmental reporting standard.",
+     "The funds are categorized as SFDR Product Type 9.0, relating to sustainable investments.",
+     "Minimum or planned sustainable investments for these funds are targeted at 0.8, with some having equivalent investments in other environmental aspects."
+  ],
+   "funds": [
+       {"LI0017502381": "ACATIS Fair Val/Ut Cl--EUR-P- EUR"},
+       {"LI0123466802": "ACATIS Fair Val/Ut Cl--CHF-P- CHF"},
+       {"LI0253998061": "ACATIS Fair Val/Ut Cl--EUR-I- EUR"},
+       {"LI0253998095": "ACATIS Fair Val/Ut Cl-USD-P USD"},
+       {"LI0306626206": "ACATIS Fair Val/Ut Cl--CHF-I- CHF"},
+       {"LI0321177912": "ACATIS Fair Val/Ut Cl-EUR-V EUR"},
+       {"LI0335987173": "ACATIS Fair Val/Ut Cl--USD-K- USD"},
+       {"LI0348132080": "CHEEqtyFd-Glob/Ut Cl--USD- USD"},
+       {"LI0348132148": "CHEEqtyFd-Glob/Ut Cl--CHF- CHF"},
+       {"LI0348132296": "CHEEqtyFd-Glob/Ut Cl--EUR- EUR"}
+   ]
+},
+{
+  "title": "Sustainable Financial Instruments Cluster",
+  "description": [
+    "Cluster encompasses funds that have varying levels of commitment to sustainable and environmentally responsible investments with financial instruments predominantly conforming to SFDR Article 8 and 9.",
+    "The cluster demonstrates a diverse set of funds with reported greenhouse gas emissions, carbon footprint coverage, and GHG intensity metrics, reflecting an active environmental monitoring approach.",
+    "Funds display a mix of energy consumption and production ratios from renewable and non-renewable sources, indicating a transition phase towards sustainability."
+  ],
+    "funds": [
+        {"BE6257702389": "BNP P.B Pen SGr/Ut EUR"},
+        {"BE6257906485": "BNP PBS Gl SC/Sh"},
+        {"BE6257909513": "BNP PBS Gl SA/Sh"},
+        {"FR0007453477": "RENTABILITE MOBILIERE FCP"},
+        {"IT0000382561": "BNL AZ ITA - FOCUS ITALIA"},
+        {"IT0001468047": "BNL AZIONI EUROPA DIV OFDPE"},
+        {"IT0004240542": "BNP PARIBAS DIN - OFDBNP"},
+        {"NL0006294167": "BNP GLOBAL HIGH/Sh EUR"}
+    ]
+},
+{
+  "title": "Sustainable Investment Cluster",
+  "description": [
+    "Comprises funds aligned with SFDR Article 8, indicating promotion of environmental or social characteristics.",
+    "Features varied coverage on GHG emissions across Scopes 1, 2, and 3 with a majority having over 50% coverage.",
+    "Demonstrates diverse financial instruments with varying degrees of minimum sustainable investments and environmental or social characteristics."
+  ],
+  "funds": [
+        {"DE0008474198": "DWS ESG BALANCE/"},
+        {"DE0008474230": "DWS EO FLEXI/ CL NC"},
+        {"DE0008471301": "DWS BAL.PTFE/"},
+        {"DE0008474248": "BARM.RENDITE/"},
+        {"DE0008474032": "DWS EU.BD.FL/ CL LD"},
+        {"DE0009769703": "DWS INTL RENT.O/ CL NC"},
+        {"DE0008476516": "DWS EO BD FD/ CL LD"},
+        {"DE0008474065": "BAL.REN.DWS/"},
+        {"DE0008474297": "BAL.INT.DWS/"}
+  ]
+},
+{
+  "title": "Focused Sustainable Investment Funds",
+  "description": [
+    "All funds are SFDR Article 8 products, focusing on investments with environmental or social characteristics.",
+    "The cluster includes funds with high coverage of GHG emissions data and substantial coverage on energy consumption from non-renewable sources.",
+    "These funds exhibit strong policies on investing in companies with sustainable practices and have low exposure to controversial sectors."
+  ],
+    "funds": [
+        {"SE0008092381": "FONDNAVIGATOR 0-100/A"},
+        {"SE0013749405": "PLACERUM DYNAMISK/B"},
+        {"SE0013749397": "PLACERUM DYNAMISK/A"},
+        {"SE0017767692": "FONDNAVI 0-100 OFFEN/"},
+        {"SE0017767700": "FONDNAVI 0-100 DEFEN/"}
+    ]
+},
+{
+  "title": "High-Sustainability ESG Funds",
+  "description": [
+    "These funds are categorized under SFDR Product Type 8 with a focus on environmental and social characteristics and sustainable investment.",
+    "They exhibit high ESG issuer coverage (>91%) and a significant portion of the funds' investments are in sustainable assets or have environmental or social characteristics.",
+    "The cluster includes funds with substantial greenhouse gas emissions data reported, indicating a comprehensive approach to ESG impact measurement."
+  ],
+    "funds": [
+        {"FR0007492665": "COMPT-CONVERTIBLES FCP"},
+        {"DE0008471376": "AXA WELT/"},
+        {"IE0008365516": "AXA ROS/UT CL-A USD"},
+        {"IE0008366589": "AXA ROS/UT CL-A JPY"},
+        {"IE0004345025": "AXA ROS/UT CL-B USD"},
+        {"IE0004354209": "AXA ROS/UT CL-B JPY"}
+    ]
+},
+{
+  "title": "Cluster: Comprehensive Sustainable Funds",
+  "description": [
+    "Funds uniformly focused on integrating environmental and social objectives with a strong adherence to sustainability and ESG criteria.",
+    "All funds within the cluster are Article 9 SFDR products indicating a higher degree of sustainability focus.",
+    "Quantitative data demonstrates significant sustainable investment ratios and greenhouse gas (GHG) emissions coverage."
+  ],
+    "funds": [
+        {"LU0034955152": "AB SIC.I-SUS GLO/USD"},
+        {"LU0034955236": "AB I Sus Gl Th/Sh Cl-BXX USD"},
+        {"LU0057025933": "AB SIC.I-SUS GLO/SH USD"},
+        {"LU0057026071": "AB I Sus Gl Th/Sh Cl-BX USD"}
+    ]
+},
+{
+  "title": "Sustainable Financial Instruments Cluster",
+  "description": [
+    "All funds have ESG-focused financial instruments with SFDR product types, signaling high sustainability standards.",
+    "The funds demonstrate a commitment to sustainability with environmental or social characteristics, yet have a portion of non-sustainable investments.",
+    "Investment alignments with the EU Taxonomy for sustainable activities are reported, showcasing an effort to follow regulatory standards for sustainability."
+  ],
+    "funds": [
+        {"SE0000912057": "BRUMMER MULTI STRATE/"},
+        {"SE0000987307": "BRUMMER MULTI EUR/"},
+        {"SE0002584235": "BRUMMER MULTI 2XL/"},
+        {"SE0005099983": "BRUMMER MULTIUTDELAN/"},
+        {"SE0006594388": "BRUMMER MULTI NOK/"}
+    ]
+},
+{
+  "title": "Sustainable Investment Funds with Low Non-Sustainable Holdings",
+  "description": [
+    "Mostly high proportions of investments with environmental or social characteristics in line with SFDR regulation across all listed funds.",
+    "Very low rates of last reported unsustainable other investments, indicating strong ESG compliance.",
+    "Large total assets under management, implying significant market influence and commitment to sustainable investment."
+  ],
+  "funds": [
+        {"NL0000292225": "Goldman Sachs E/Sh EUR"},
+        {"NL0006311847": "ING Onroerend G/Sh EUR"},
+        {"NL0010290557": "Duration Matchi/EUR"}
+  ]
+},
+
+
+
+
+
+
+
+
+
+{
+  "title": "High-Coverage ESG-Focused Funds",
+  "description": [
+    "All funds have a high level of environmental, social, and governance (ESG) characteristics, with minimum or planned investments and other investments emphasizing these aspects.",
+    "Extensive data on greenhouse gas (GHG) emissions scopes and coverage are provided, but GHG intensity values are mixed, with some funds not providing intensity data.",
+    "The cluster includes funds with large asset under management (AUM), signifying substantial financial weight and potential impact in the ESG investment space."
+  ],
+    "funds": [
+        {"IE0008042461": "SHRT-TM INV/SHS USD"},
+        {"IE0008004719": "SHRT-TM INV/SHS GBP"},
+        {"IE0004329607": "SHRT-TM INV/SHS CL-CORP USD"},
+        {"IE0004329375": "SHRT-TM INV/SHS CL-INSTL ACCUMG USD"},
+        {"IE0004904748": "SHRT-TM INV/SHS EUR"},
+        {"LU0052864419": "INVESCO FDS-INV.GLO/SH USD"}
+    ]
+},
+{
+  "title": "High Coverage ESG Fund Cluster",
+  "description": [
+    "Funds predominantly invest in companies with high GHG emission coverage, indicating comprehensive ESG data reporting.",
+    "Carbon footprint data for Scope 1, 2, and 3 is well represented, with intensive monitoring of energy consumption and GHG intensity.",
+    "The majority of the funds show a high level of compliance with UN Global Compact principles, reflecting a focus on sustainable and ethical practices."
+  ],
+  "funds": [
+        {"FR0007475843": "ODDO BHF CHINA /EUR"},
+        {"DE0009770206": "ODDOBHF M.M./ CL CR-EUR"},
+        {"DE0008478090": "BASIS-FDS NHLT/"},
+        {"DE0008478058": "ODDOB.F.E.F./ CL DR-EUR"}
+  ]
+},
+{
+  "title": "ESG-Focused Funds",
+  "description": [
+    "Cluster comprises funds aimed at sustainable and responsible investments following the SFDR Article 8.",
+    "The funds in the cluster generally target a mix of environmental or social characteristics and sustainable investments.",
+    "All funds within this group share a commitment to ESG considerations and align with a minimum SFDR Article 8."
+  ],
+  "funds": [
+        {"FR0000291239": "CPR CASH P SI."},
+        {"DE0008484957": "AMNDI WNDLANLHN/"},
+        {"IT0001250205": "AMUNDI OBBL BREVE TERMINE"},
+        {"IT0005241440": "AMUNDI VALORE ITALIA PIR"}
+  ]
+},
+
+
+
+
+
+
+
+
+{
+  "title": "SFDR Article 8 Compliant Funds",
+  "description": [
+    "All funds are compliant with SFDR Article 8, indicating they promote environmental or social characteristics.",
+    "Investments align with EU Taxonomy, with minimal proportions in sustainable investments, including taxonomy-aligned activities.",
+    "There are thresholds for excluding investments in alcohol, conventional weapons, coal, gambling, and other fossil fuels."
+  ],
+    "funds": [
+        {"NO0010102866": "DNB Grønt Skifte Norden A"},
+        {"NO0010827306": "DNBGRØNTNORDEN/EQ. FD"}
+    ]
+},
+{
+  "title": "SFDR Article 8 Cluster",
+  "description": [
+    "All funds are classified under SFDR Product Type 8, indicating they promote environmental or social characteristics.",
+    "The cluster includes funds that comply with a minimum proportion of SFDR Article 8 requirements, with financial instruments ranging from around 51% to 100% towards sustainable investments.",
+    "Some diversity in manufacturer PRI notation percentage is present, but the majority have predominantly high sustainability scores, reflecting alignment with ESG goals."
+  ],
+    "funds": [
+        {"AT0000946488": "RAIFF KAG/R 42 FONDS A"},
+        {"AT0000859582": "RAIFF KAG/RAI ESG GLO RENT R A"},
+        {"AT0000859509": "RAIFF KAG/RAIFF NACHH RENT R A"},
+        {"AT0000805221": "RAIFF KAG/RAIFF NACHH RENT R T"},
+        {"AT0000805486": "RAIFF KAG/RAI ESG GLO RENT R T"},
+        {"AT0000785340": "RAIFF KAG/RAI ESG GLO RENT R V"},
+        {"AT0000820139": "RAIFF KAG/RAIFF MEG ESG AKT R A"}
+    ]
+},
+{
+  "title": "SFDR Article 8 ESG Funds",
+  "description": [
+    "These funds are all classified as SFDR Article 8 products, meaning they promote environmental or social characteristics.",
+    "The cluster includes both equity and fixed-income financial instruments, with a varying proportion of sustainable investments.",
+    "Fund managers are actively involved in ESG integration with significant coverage of greenhouse gas emissions reporting across Scope 1, 2, and 3."
+  ],
+    "funds": [
+        {"FR0007475843": "ODDO BHF CHINA /EUR"},
+        {"DE0009770206": "ODDOBHF M.M./ CL CR-EUR"},
+        {"DE0008478090": "BASIS-FDS NHLT/"},
+        {"DE0008478058": "ODDOB.F.E.F./ CL DR-EUR"}
+    ]
+},
+{
+  "title": "Large-Scale SFDR Article 8 Funds",
+  "description": [
+    "Comprises funds aligned with EU SFDR Article 8, indicating they promote environmental or social characteristics.",
+    "All funds in this cluster have a substantial commitment to environmental or social factors, with at least 90% of planned investments reflecting this focus.",
+    "The cluster includes funds with significant assets under management (AUM), underscoring their influence in ESG-aligned investment strategies."
+  ],
+    "funds": [
+        {"IE0001534761": "G SACHS FD/SHS USD"},
+        {"LU0040769829": "GS FDS-GL.EQ/SH USD"},
+        {"LU0050126431": "GS FDS-ASIA EQ/SH USD"}
+    ]
+},
+{
+  "title": "SFDR Art 8 and Low-Carbon Profile",
+  "description": [
+    "Includes funds aligned with SFDR Article 8, focusing on investments with environmental or social characteristics.",
+    "Displays a comprehensive carbon footprint analysis, covering Scope 1, 2, and 3 GHG emissions.",
+    "Features significant asset under management (AUM) with sustainable investment objectives and lower exposure to fossil fuels."
+  ],
+    "funds": [
+        {"LU0048388663": "SCHRODER ISF-ASIAN/SH USD"},
+        {"LU0049853897": "SCHRODER/SH USD"},
+        {"LU0062906986": "SCHRODER ISF-ASIAN/USD"},
+        {"LU0062903967": "SCHRODER/USD"}
+    ]
+},
+{
+  "title": "High SFDR 8 ESG Funds",
+  "description": [
+    "This cluster represents funds with strong commitments to sustainable investing, with 100% aiming to comply with SFDR Article 8 standards.",
+    "High GHG coverage and intensity reporting is indicated, with nearly full coverage of Scope 1, 2, and 3 GHG emissions across the investments.",
+    "These funds have substantial assets under management, with some immense figures upwards of 200 million euros, denoting significant market influence and potential for driving ESG impact."
+  ],
+    "funds": [
+        {"NL0009272764": "VanEck ETFs N.V/Ut EUR"},
+        {"NL0009690239": "VanEck ETFs N.V/Sh EUR"},
+        {"NL0010731816": "VanEck Vectors /Ut EUR"}
+    ]
+
+},
+{
+  "title": "Clustered ESG Funds - SFDR Article 8 Emphasis",
+  "description": [
+    "All funds in the cluster have a financial instrument percentage of minimum SFDR Article 8 funds at 0.02.",
+    "Each fund allocates at least 75% of investments with environmental or social characteristics, with an actual figure reported at 92%.",
+    "The greenhouse gas (GHG) emissions coverage for Scopes 1, 2, and 3 are uniformly reported at 36%, with a total fund AUM of 19,959,894,482."
+  ],
+    "funds": [
+        {"LU0044957727": "AB FCP I-AMER.INC.A/SH USD"},
+        {"LU0044957990": "AB I Am Inc/Ut Cl-B USD"},
+        {"LU0044958022": "AB FCP I-AMER.INC.C/USD"}
+    ]
+},
+{
+  "title": "High ESG Compliance SFDR Art. 8 and 9 Funds",
+  "description": [
+    "Focus on Article 8 and 9 of the SFDR, emphasizing transparency in promoting environmental and social characteristics, and sustainable investment.",
+    "Exhibits substantial allocations towards sustainable investments and complies with EU SFDR regulations on ESG criteria.",
+    "Cluster contains funds with high carbon footprint transparency and moderate exposure to transitional and enabling activities."
+  ],
+    "funds": [
+        {"AT0000948583": "RAIFF KAG/R 45 FONDS A"},
+        {"AT0000811674": "RAIFF KAG/RAIFF PAR14 ESG MIX R T"},
+        {"AT0000859236": "RAIFF KAG/R 9 NACHH NOST FDS A"},
+        {"AT0000859624": "RAIFF KAG/R 6 FONDS A"},
+        {"AT0000811666": "RAIFF KAG/RAIFF PAR14 ESG MIX R A"}
+    ]
+},
+
+{
+  "title": "SFDR Article 9 Compliant Funds with Environmental Characteristics",
+  "description": [
+    "All funds are identified as sustainable investment products under SFDR Article 9.",
+    "Most funds have a majority of investments aligned with environmental or social characteristics, typically around 51-66.67%.",
+    "One fund has specified percentages for both minimum sustainable investments (80%) and social objectives (80%)."
+  ],
+    "funds": [
+        {"LI0010404585": "H.A.M.Glb Cv BF/Ut Cl--EUR-A- EUR"},
+        {"LI0022353390": "KEOX Fd-ESG Bd/Ut Cl--EUR-R- EUR"},
+        {"LI0028897788": "H.A.M.Glb Cv BF/Ut Cl--USD-A- USD"},
+        {"LI0037862872": "ChmSusGlCnBFd/Ut Cl--EUR-P- EUR"},
+        {"LI0042307384": "TL Nachhaltigfd/Ut Cl--BRASCRI- CHF"},
+        {"LI0045967341": "H.A.M.Glb Cv BF/Ut Cl--CHF-A- CHF"},
+        {"LI0148578169": "AQUIS-LuViFd/Ut Cl--USD-R- USD"},
+        {"LI0183680391": "Beagle Flag Fd/Ut EUR"},
+        {"LI0185254757": "KEOX Fd-ESG Bd/Ut Cl--CHF-R- CHF"},
+        {"LI0185254765": "KEOX Fd-ESG Bd/Ut Cl--USD-R- USD"},
+        {"LI0245942557": "TL Nachhaltigfd/Ut Cl--HILFSWERKE-"},
+        {"LI0292265704": "ChmSusGlCnBFd/Ut Cl--CHF-P- CHF"},
+        {"LI0324221725": "ChmSusGlCnBFd/Ut Cl--EUR-I- EUR"},
+        {"LI0324221808": "ChmSusGlCnBFd/Ut Cl--CHF-I- CHF"},
+        {"LI0334507477": "AQUIS-LuViFd/Ut Cl--CHF-R- CHF"},
+        {"LI0334507485": "AQUIS-LuViFd/Ut Cl--EUR-R- EUR"},
+        {"LI0336894352": "H.A.M.Glb Cv BF/Ut Cl--EUR-D- EUR"},
+        {"LI0336894360": "H.A.M.Glb Cv BF/Ut Cl--USD-D- USD"},
+        {"LI0336894378": "H.A.M.Glb Cv BF/Ut Cl--CHF-D- CHF"},
+        {"LI0339972288": "GlbMDbaSMEFd/Ut Cl--I- USD"},
+        {"LI0351138891": "KEOX Fd-ESG Bd/Ut Cl--EUR-I- EUR"},
+        {"LI0351138917": "KEOX Fd-ESG Bd/Ut Cl--CHF-I- CHF"},
+        {"LI0351138925": "KEOX Fd-ESG Bd/Ut Cl--USD-I- USD"},
+        {"LI0364737259": "H.A.M.Glb Cv BF/Ut Cl--GBP-A- GBP"},
+        {"LI0394750827": "SwLiGSF-iConOr/Ut Cl--EUR- EUR"},
+        {"LI0394750835": "SwLiGSF-iConOr/Ut Cl--CHF- CHF"},
+        {"LI0394750843": "SwLiGSF-iDynTi/Ut Cl--EUR- EUR"},
+        {"LI0394750850": "SwLiGSF-iDynTi/Ut Cl--CHF- CHF"},
+        {"LI0408681091": "AQUIS-LuViFd/Ut Cl--USD-I- USD"},
+        {"LI0408681109": "AQUIS-LuViFd/Ut Cl--USD-I2- USD"},
+        {"LI0408681117": "AQUIS-LuViFd/Ut Cl--CHF-I- CHF"},
+        {"LI0408681125": "AQUIS-LuViFd/Ut Cl--CHF-I2- CHF"},
+        {"LI0466183220": "NEMO Fund/Ut Cl-EUR EUR"},
+        {"LI0466188294": "NEMO Fund/Ut Cl--CZK- CZK"}
+    ]
+},
+
+
+{
+  "title": "Cluster of ESG Funds 1.11",
+  "description": [
+    "All funds share an ESG version index of 1.11, indicating alignment with specific ESG criteria.",
+    "Varied fund sizes with Total Fund AUM ranging from around 7 million to over 2.7 billion.",
+    "Some funds have specified '6.0' under SFDR Product Type, which may indicate compliance with the EU Sustainable Finance Disclosure Regulation (SFDR)."
+  ],
+    "funds": [
+        {"GB0005494629": "M&G SECU/EQUITIES INVE GBP"},
+        {"GB0031616815": "M&G SECU/GLOBAL MACRO GBP"},
+        {"GB0030926736": "M&G SECU/NORTH AMERICA GBP"},
+        {"GB0030927700": "M&G SECU/EUROPEAN SUST GBP"},
+        {"GB0030932676": "M&G SECU/GLOBAL BASICS EUR EUR"},
+        {"GB0030932783": "M&G SECU/GLOBAL BASICS EUR"},
+        {"GB0030932452": "M&G SECU/GLOBAL THEMES GBP"},
+        {"GB0031110843": "M&G SECU/INDEX TRACKER GBP"},
+        {"GB0031111700": "M&G SECU/UK SLCT A IN GBP"},
+        {"GB0031285678": "M&G SECU/CORPORATE BD GBP"},
+        {"GB0030939556": "M&G SECU/ASIAN GBP A'A GBP"},
+        {"GB0031286080": "M&G SECU/DIVIDEND STER GBP"},
+        {"GB0031107807": "M&G SECU/GILT & FIXED GBP"},
+        {"GB0031111817": "M&G SECU/UK SLCT A AC GBP"},
+        {"GB0031289217": "M&G SECU/RECOVERY STER GBP"},
+        {"GB0031289324": "M&G SECU/SMALL CO'S ST GBP"},
+        {"GB0031288912": "M&G SECU/INTERNATIONAL GBP"},
+        {"GB0030939440": "M&G SECU/ASIAN GBP A'I GBP"},
+        {"GB0030937840": "M&G SECU/GLOBAL SUSTAI GBP"},
+        {"GB0031107021": "M&G SECU/EXTRA INCOME GBP"},
+        {"GB0030938368": "M&G SECU/JAPAN STERLIN GBP"},
+        {"GB0031110397": "M&G SECU/SHORT DATED C GBP"},
+        {"GB0031111361": "M&G SECU/INDEX LKD BON GBP"},
+        {"GB0031960700": "M&G SECU/MANAGED GWTH GBP"},
+        {"GB0031957219": "M&G SECU/INV '2'HIGH Y GBP"},
+        {"GB0031958738": "M&G SECU/INV '3'EMERGI GBP"},
+        {"GB0031960585": "M&G SECU/EPISODE GWTH GBP"},
+        {"GB0003692174": "M&G GUER/OFFSHORE CORP GBP"},
+        {"GB0003717179": "M&G GUER/OFFSHORE UK S A GBP"},
+        {"GG00B1YMBS31": "M&G GUER/OFFSHORE OPTI GBP"},
+        {"GG00BSS86034": "M&G GUER/OFFSHORE GLOB INC GBP"},
+        {"GG00BSS86364": "M&G GUER/OFFSHORE UK S I GBP"}
+    ]
+},
+
+
+{
+  "title": "ESG Compliant Investment Funds",
+  "description": [
+    "Large proportion invested in environmental/social characteristics, with a target of at least 75% ESG-related investments.",
+    "Low exposure to non-sustainable investments, under 7% across all listed instruments.",
+    "Commitment to excluding adult entertainment and gambling-related investments with a strict threshold of 1%."
+  ],
+    "funds": [
+        {"ES0159259003": "MAGALLANES EUROPEAN EQTY FI/PT E"},
+        {"ES0159259011": "MAGALLANES EUROPEAN EQTY FI/PT M"},
+        {"ES0159259029": "MAGALLANES EUROPEAN EQTY FI/PT P"},
+        {"ES0159201005": "MAGALLANES IBERIAN EQTY FI/PT E"},
+        {"ES0159201013": "MAGALLANES IBERIAN EQTY FI/PT M"},
+        {"ES0159201021": "MAGALLANES IBERIAN EQTY FI/PT P"}
+    ]
+},
+{
+  "title": "High ESG Compliance Funds",
+  "description": [
+    "The cluster represents funds with high levels of planned and actual investments with environmental or social characteristics, typically above 95% compliance.",
+    "These funds showcase a significant coverage of greenhouse gas emissions metrics (Scope 1, Scope 2, and Scope 3), indicating comprehensive climate-related reporting.",
+    "A large portion of the funds are characterized by zero or minimal exposure to companies active in the fossil fuel sector, demonstrating a focus on sustainable investment."
+  ],
+    "funds": [
+        {"NL0009676915": "Pens Fds 5-7/Ut Cl-U CAP EUR"},
+        {"NL0009676923": "Pens Fd 8-10 NL/Ut Cl-U CAP EUR"},
+        {"NL0009676931": "Pen Fd 11-15 NL/Ut Cl-U CAP EUR"},
+        {"NL0009676949": "Pens Fds 15+ NL/Ut Cl-U CAP EUR"},
+        {"NL0001130499": "Sov LT Bd F NL/Ut Cl-I CAP EUR"},
+        {"NL0001130481": "Sov Bd Fd NL/Ut Cl-T CAP EUR"},
+        {"NL0010489373": "Goldman Sachs S/Sh Vtg FPd"},
+        {"NL0010489365": "DELTA LLOYD ASS/Sh Vtg FPd"}
+    ]
+},
+
+
+
+
+
+
+
+
+{
+  "title": "Low Impact ESG Funds",
+  "description": [
+    "The funds have minimum exposure to investments with substantial sustainable characteristics and are under SFDR Article 8.",
+    "Greenhouse Gas (GHG) intensity coverage within the fund portfolio is at the lowest threshold, indicating low carbon intensity investments.",
+    "The funds strictly exclude investments with significant involvement in controversial weapons, gambling, oil, and pesticides, aligning with stringent ESG criteria."
+  ],
+    "funds": [
+        {"FR0007465075": "ECOFI QUANT OBLIG.FCP 3DEC"}
+    ]
+},
+
+
+
+
+
+
+
+
+
+{
+  "title": "Cluster of Mixed ESG and Financial Products",
+  "description": [
+    "All funds share the same EET Version 1.11, signifying a standard approach to the EU's ESG disclosure.",
+    "The cluster has a mix of Product Types 6.0 (focusing on sustainable investment) and 8.0 (light green financial products or products promoting environmental or social characteristics).",
+    "A subset of funds (with BE ISINs) also have a French AMF Doctrine Approach of 3.0, indicating a particular compliance with the French regulatory framework for ESG investment."
+  ],
+    "funds": [
+        {"BE0940607956": "Bel Eq Im/Sh Cl-C EUR"},
+        {"BE0942872327": "Belfius Pl Bds/Ut Cl-C EUR"},
+        {"BE6214508093": "Bel Eq Im/Sh Cl-Lock EUR"},
+        {"BE6286695281": "Bel Por MM30/Ut Cl-C EUR"},
+        {"GB0000804335": "BARG MANA/EUROPEAN GROW A GBP"},
+        {"GB0000799923": "BARG MANA/EASTERN TRUST A GBP"},
+        {"GB0033521955": "BARG MANA/EASTERN TRUST USD"},
+        {"IE0000931182": "BRNG GB/SHS CL-A USD"},
+        {"IE0000830236": "BRNG INT/SHS CL-A USD"},
+        {"IE0000838304": "BRNG EM/SHS CL-A USD"},
+        {"IE0004866665": "BRNG INT/SHS CL-A EUR"},
+        {"IE0004851352": "BRNG GB/SHS EUR"},
+        {"IE0004850503": "BRNG EM/SHS CL-A EUR"}
+    ]
+},
+
+
+
+{
+  "title": "Low SFDR Products with Moderate Carbon Intensity",
+  "description": [
+    "These funds are classified as Article 8 under SFDR, reflecting sustainability focus with some environmental or social characteristics.",
+    "They have moderate absolute and intensity-based GHG emissions across Scope 1, 2, and 3, with some exposure to fossil fuel sector.",
+    "The cluster represents funds with a good size of assets under management (AUM), suggesting a significant market presence."
+  ],
+  "funds": [
+        {"DE0008480682": "LBBW RENT.EO/ CL R"},
+        {"DE0009766964": "LBBW R.EO.FL/"},
+        {"DE0009771964": "LBBW SCH.P.N/"}
+  ]
+}
+
+]
+
